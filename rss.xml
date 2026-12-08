@@ -7,6 +7,7 @@
     <!-- Datos del canal: obligatorios title, link y description -->
     <title>Club de Senderismo Cumbre · Próximas salidas</title>
     <link>https://www.ejemplo.es/</link>
+    <atom:link href="https://adrianfn7.github.io/cumbre/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Avisos de las salidas y noticias del club.</description>
     <language>es-es</language>
     <lastBuildDate>Tue, 27 Oct 2026 17:00:00 +0000</lastBuildDate>
